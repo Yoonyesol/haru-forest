@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #fffdf5;
+  --color-leaf: #243c31;
+  --color-moss: #486151;
+}
+
+body {
+  background: #f4f2e7;
+  color: var(--color-leaf);
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+.grove {
+  background:
+    radial-gradient(ellipse at 20% 112%, #719474 0 37%, transparent 37.4%),
+    radial-gradient(ellipse at 80% 120%, #88aa85 0 47%, transparent 47.4%),
+    radial-gradient(circle at 80% 23%, #fff1be 0 8%, transparent 8.5%),
+    linear-gradient(160deg, #d4e3cf, #f3eed7);
+}
