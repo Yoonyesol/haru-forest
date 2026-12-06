@@ -27,6 +27,7 @@ PWA 매니페스트와 서비스 워커는 프로덕션 빌드에서 생성됩�
 
 ## 기획 문서
 
+- [기술 스택과 선택 이유](docs/TECH_STACK.md)
 - [제품 기획서 및 기능 요구사항](docs/PRD.md)
 - [구현 로드맵](docs/ROADMAP.md)
 - [데이터베이스 설계](docs/DATABASE.md)
